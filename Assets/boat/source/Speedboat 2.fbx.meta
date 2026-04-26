@@ -1,0 +1,786 @@
+fileFormatVersion: 2
+guid: 2ee9064d81d75f741996e8a31b7ec749
+timeCreated: 1745944707
+licenseType: Free
+ModelImporter:
+  serializedVersion: 22
+  fileIDToRecycleName:
+    100000: group
+    100002: group1
+    100004: group2
+    100006: group3
+    100008: group4
+    100010: group5
+    100012: group6
+    100014: group7
+    100016: pasted__group
+    100018: pasted__group2
+    100020: pasted__pasted__group4
+    100022: pasted__pasted__group5
+    100024: pasted__pasted__group6
+    100026: pasted__pasted__group8
+    100028: pasted__pasted__pCube21
+    100030: pasted__pasted__pCube22
+    100032: pasted__pasted__pCube23
+    100034: pasted__pasted__pCube32
+    100036: pasted__pasted__pCylinder100
+    100038: pasted__pasted__pCylinder102
+    100040: pasted__pasted__pCylinder103
+    100042: pasted__pasted__pCylinder105
+    100044: pasted__pasted__pCylinder106
+    100046: pasted__pasted__pCylinder108
+    100048: pasted__pasted__pCylinder109
+    100050: pasted__pasted__pCylinder110
+    100052: pasted__pasted__pCylinder111
+    100054: pasted__pasted__pCylinder112
+    100056: pasted__pasted__pCylinder113
+    100058: pasted__pasted__pCylinder114
+    100060: pasted__pasted__pCylinder115
+    100062: pasted__pasted__pCylinder116
+    100064: pasted__pasted__pCylinder117
+    100066: pasted__pasted__pCylinder118
+    100068: pasted__pasted__pCylinder119
+    100070: pasted__pasted__pCylinder69
+    100072: pasted__pasted__pCylinder70
+    100074: pasted__pasted__pCylinder72
+    100076: pasted__pasted__pCylinder73
+    100078: pasted__pasted__pCylinder74
+    100080: pasted__pasted__pCylinder75
+    100082: pasted__pasted__pCylinder76
+    100084: pasted__pasted__pCylinder78
+    100086: pasted__pasted__pCylinder79
+    100088: pasted__pasted__pCylinder80
+    100090: pasted__pasted__pCylinder84
+    100092: pasted__pasted__pCylinder85
+    100094: pasted__pasted__pCylinder87
+    100096: pasted__pasted__pCylinder88
+    100098: pasted__pasted__pCylinder89
+    100100: pasted__pasted__pCylinder97
+    100102: pasted__pasted__pCylinder98
+    100104: pasted__pasted__pCylinder99
+    100106: pasted__pasted__pPipe42
+    100108: pasted__pCube4
+    100110: pasted__pCube4 1
+    100112: pasted__pCube4 2
+    100114: pasted__pCube4 3
+    100116: pasted__pCube6
+    100118: pasted__pCube7
+    100120: pasted__pCylinder1
+    100122: pasted__pCylinder122
+    100124: pasted__pCylinder123
+    100126: pasted__pCylinder2
+    100128: pasted__pCylinder4
+    100130: pasted__pCylinder5
+    100132: pasted__pCylinder6
+    100134: pasted__pPipe43
+    100136: pasted__pPipe44
+    100138: pCube1
+    100140: pCube10
+    100142: pCube11
+    100144: pCube12
+    100146: pCube13
+    100148: pCube14
+    100150: pCube15
+    100152: pCube16
+    100154: pCube17
+    100156: pCube18
+    100158: pCube19
+    100160: pCube2
+    100162: pCube20
+    100164: pCube21
+    100166: pCube22
+    100168: pCube23
+    100170: pCube24
+    100172: pCube3
+    100174: pCube4
+    100176: pCube6
+    100178: pCube7
+    100180: pCube8
+    100182: pCube9
+    100184: pCylinder1
+    100186: pCylinder10
+    100188: pCylinder11
+    100190: pCylinder2
+    100192: pCylinder3
+    100194: pCylinder4
+    100196: pCylinder5
+    100198: pCylinder6
+    100200: pCylinder7
+    100202: pCylinder8
+    100204: pCylinder9
+    100206: pPlane1
+    100208: pPlane2
+    100210: //RootNode
+    400000: group
+    400002: group1
+    400004: group2
+    400006: group3
+    400008: group4
+    400010: group5
+    400012: group6
+    400014: group7
+    400016: pasted__group
+    400018: pasted__group2
+    400020: pasted__pasted__group4
+    400022: pasted__pasted__group5
+    400024: pasted__pasted__group6
+    400026: pasted__pasted__group8
+    400028: pasted__pasted__pCube21
+    400030: pasted__pasted__pCube22
+    400032: pasted__pasted__pCube23
+    400034: pasted__pasted__pCube32
+    400036: pasted__pasted__pCylinder100
+    400038: pasted__pasted__pCylinder102
+    400040: pasted__pasted__pCylinder103
+    400042: pasted__pasted__pCylinder105
+    400044: pasted__pasted__pCylinder106
+    400046: pasted__pasted__pCylinder108
+    400048: pasted__pasted__pCylinder109
+    400050: pasted__pasted__pCylinder110
+    400052: pasted__pasted__pCylinder111
+    400054: pasted__pasted__pCylinder112
+    400056: pasted__pasted__pCylinder113
+    400058: pasted__pasted__pCylinder114
+    400060: pasted__pasted__pCylinder115
+    400062: pasted__pasted__pCylinder116
+    400064: pasted__pasted__pCylinder117
+    400066: pasted__pasted__pCylinder118
+    400068: pasted__pasted__pCylinder119
+    400070: pasted__pasted__pCylinder69
+    400072: pasted__pasted__pCylinder70
+    400074: pasted__pasted__pCylinder72
+    400076: pasted__pasted__pCylinder73
+    400078: pasted__pasted__pCylinder74
+    400080: pasted__pasted__pCylinder75
+    400082: pasted__pasted__pCylinder76
+    400084: pasted__pasted__pCylinder78
+    400086: pasted__pasted__pCylinder79
+    400088: pasted__pasted__pCylinder80
+    400090: pasted__pasted__pCylinder84
+    400092: pasted__pasted__pCylinder85
+    400094: pasted__pasted__pCylinder87
+    400096: pasted__pasted__pCylinder88
+    400098: pasted__pasted__pCylinder89
+    400100: pasted__pasted__pCylinder97
+    400102: pasted__pasted__pCylinder98
+    400104: pasted__pasted__pCylinder99
+    400106: pasted__pasted__pPipe42
+    400108: pasted__pCube4
+    400110: pasted__pCube4 1
+    400112: pasted__pCube4 2
+    400114: pasted__pCube4 3
+    400116: pasted__pCube6
+    400118: pasted__pCube7
+    400120: pasted__pCylinder1
+    400122: pasted__pCylinder122
+    400124: pasted__pCylinder123
+    400126: pasted__pCylinder2
+    400128: pasted__pCylinder4
+    400130: pasted__pCylinder5
+    400132: pasted__pCylinder6
+    400134: pasted__pPipe43
+    400136: pasted__pPipe44
+    400138: pCube1
+    400140: pCube10
+    400142: pCube11
+    400144: pCube12
+    400146: pCube13
+    400148: pCube14
+    400150: pCube15
+    400152: pCube16
+    400154: pCube17
+    400156: pCube18
+    400158: pCube19
+    400160: pCube2
+    400162: pCube20
+    400164: pCube21
+    400166: pCube22
+    400168: pCube23
+    400170: pCube24
+    400172: pCube3
+    400174: pCube4
+    400176: pCube6
+    400178: pCube7
+    400180: pCube8
+    400182: pCube9
+    400184: pCylinder1
+    400186: pCylinder10
+    400188: pCylinder11
+    400190: pCylinder2
+    400192: pCylinder3
+    400194: pCylinder4
+    400196: pCylinder5
+    400198: pCylinder6
+    400200: pCylinder7
+    400202: pCylinder8
+    400204: pCylinder9
+    400206: pPlane1
+    400208: pPlane2
+    400210: //RootNode
+    2300000: pasted__pasted__pCube21
+    2300002: pasted__pasted__pCube22
+    2300004: pasted__pasted__pCube23
+    2300006: pasted__pasted__pCube32
+    2300008: pasted__pasted__pCylinder100
+    2300010: pasted__pasted__pCylinder102
+    2300012: pasted__pasted__pCylinder103
+    2300014: pasted__pasted__pCylinder105
+    2300016: pasted__pasted__pCylinder106
+    2300018: pasted__pasted__pCylinder108
+    2300020: pasted__pasted__pCylinder109
+    2300022: pasted__pasted__pCylinder110
+    2300024: pasted__pasted__pCylinder111
+    2300026: pasted__pasted__pCylinder112
+    2300028: pasted__pasted__pCylinder113
+    2300030: pasted__pasted__pCylinder114
+    2300032: pasted__pasted__pCylinder115
+    2300034: pasted__pasted__pCylinder116
+    2300036: pasted__pasted__pCylinder117
+    2300038: pasted__pasted__pCylinder118
+    2300040: pasted__pasted__pCylinder119
+    2300042: pasted__pasted__pCylinder69
+    2300044: pasted__pasted__pCylinder70
+    2300046: pasted__pasted__pCylinder72
+    2300048: pasted__pasted__pCylinder73
+    2300050: pasted__pasted__pCylinder74
+    2300052: pasted__pasted__pCylinder75
+    2300054: pasted__pasted__pCylinder76
+    2300056: pasted__pasted__pCylinder78
+    2300058: pasted__pasted__pCylinder79
+    2300060: pasted__pasted__pCylinder80
+    2300062: pasted__pasted__pCylinder84
+    2300064: pasted__pasted__pCylinder85
+    2300066: pasted__pasted__pCylinder87
+    2300068: pasted__pasted__pCylinder88
+    2300070: pasted__pasted__pCylinder89
+    2300072: pasted__pasted__pCylinder97
+    2300074: pasted__pasted__pCylinder98
+    2300076: pasted__pasted__pCylinder99
+    2300078: pasted__pasted__pPipe42
+    2300080: pasted__pCube4
+    2300082: pasted__pCube4 1
+    2300084: pasted__pCube4 2
+    2300086: pasted__pCube4 3
+    2300088: pasted__pCube6
+    2300090: pasted__pCube7
+    2300092: pasted__pCylinder1
+    2300094: pasted__pCylinder122
+    2300096: pasted__pCylinder123
+    2300098: pasted__pCylinder2
+    2300100: pasted__pCylinder4
+    2300102: pasted__pCylinder5
+    2300104: pasted__pCylinder6
+    2300106: pasted__pPipe43
+    2300108: pasted__pPipe44
+    2300110: pCube1
+    2300112: pCube10
+    2300114: pCube11
+    2300116: pCube12
+    2300118: pCube13
+    2300120: pCube14
+    2300122: pCube15
+    2300124: pCube16
+    2300126: pCube17
+    2300128: pCube18
+    2300130: pCube19
+    2300132: pCube2
+    2300134: pCube20
+    2300136: pCube21
+    2300138: pCube22
+    2300140: pCube23
+    2300142: pCube24
+    2300144: pCube3
+    2300146: pCube4
+    2300148: pCube6
+    2300150: pCube7
+    2300152: pCube8
+    2300154: pCube9
+    2300156: pCylinder1
+    2300158: pCylinder10
+    2300160: pCylinder11
+    2300162: pCylinder2
+    2300164: pCylinder3
+    2300166: pCylinder4
+    2300168: pCylinder5
+    2300170: pCylinder6
+    2300172: pCylinder7
+    2300174: pCylinder8
+    2300176: pCylinder9
+    2300178: pPlane1
+    2300180: pPlane2
+    3300000: pasted__pasted__pCube21
+    3300002: pasted__pasted__pCube22
+    3300004: pasted__pasted__pCube23
+    3300006: pasted__pasted__pCube32
+    3300008: pasted__pasted__pCylinder100
+    3300010: pasted__pasted__pCylinder102
+    3300012: pasted__pasted__pCylinder103
+    3300014: pasted__pasted__pCylinder105
+    3300016: pasted__pasted__pCylinder106
+    3300018: pasted__pasted__pCylinder108
+    3300020: pasted__pasted__pCylinder109
+    3300022: pasted__pasted__pCylinder110
+    3300024: pasted__pasted__pCylinder111
+    3300026: pasted__pasted__pCylinder112
+    3300028: pasted__pasted__pCylinder113
+    3300030: pasted__pasted__pCylinder114
+    3300032: pasted__pasted__pCylinder115
+    3300034: pasted__pasted__pCylinder116
+    3300036: pasted__pasted__pCylinder117
+    3300038: pasted__pasted__pCylinder118
+    3300040: pasted__pasted__pCylinder119
+    3300042: pasted__pasted__pCylinder69
+    3300044: pasted__pasted__pCylinder70
+    3300046: pasted__pasted__pCylinder72
+    3300048: pasted__pasted__pCylinder73
+    3300050: pasted__pasted__pCylinder74
+    3300052: pasted__pasted__pCylinder75
+    3300054: pasted__pasted__pCylinder76
+    3300056: pasted__pasted__pCylinder78
+    3300058: pasted__pasted__pCylinder79
+    3300060: pasted__pasted__pCylinder80
+    3300062: pasted__pasted__pCylinder84
+    3300064: pasted__pasted__pCylinder85
+    3300066: pasted__pasted__pCylinder87
+    3300068: pasted__pasted__pCylinder88
+    3300070: pasted__pasted__pCylinder89
+    3300072: pasted__pasted__pCylinder97
+    3300074: pasted__pasted__pCylinder98
+    3300076: pasted__pasted__pCylinder99
+    3300078: pasted__pasted__pPipe42
+    3300080: pasted__pCube4
+    3300082: pasted__pCube4 1
+    3300084: pasted__pCube4 2
+    3300086: pasted__pCube4 3
+    3300088: pasted__pCube6
+    3300090: pasted__pCube7
+    3300092: pasted__pCylinder1
+    3300094: pasted__pCylinder122
+    3300096: pasted__pCylinder123
+    3300098: pasted__pCylinder2
+    3300100: pasted__pCylinder4
+    3300102: pasted__pCylinder5
+    3300104: pasted__pCylinder6
+    3300106: pasted__pPipe43
+    3300108: pasted__pPipe44
+    3300110: pCube1
+    3300112: pCube10
+    3300114: pCube11
+    3300116: pCube12
+    3300118: pCube13
+    3300120: pCube14
+    3300122: pCube15
+    3300124: pCube16
+    3300126: pCube17
+    3300128: pCube18
+    3300130: pCube19
+    3300132: pCube2
+    3300134: pCube20
+    3300136: pCube21
+    3300138: pCube22
+    3300140: pCube23
+    3300142: pCube24
+    3300144: pCube3
+    3300146: pCube4
+    3300148: pCube6
+    3300150: pCube7
+    3300152: pCube8
+    3300154: pCube9
+    3300156: pCylinder1
+    3300158: pCylinder10
+    3300160: pCylinder11
+    3300162: pCylinder2
+    3300164: pCylinder3
+    3300166: pCylinder4
+    3300168: pCylinder5
+    3300170: pCylinder6
+    3300172: pCylinder7
+    3300174: pCylinder8
+    3300176: pCylinder9
+    3300178: pPlane1
+    3300180: pPlane2
+    4300000: pCube1
+    4300002: pasted__pCylinder1
+    4300004: pasted__pCylinder2
+    4300006: pasted__pCylinder4
+    4300008: pasted__pCylinder5
+    4300010: pasted__pasted__pPipe42
+    4300012: pasted__pasted__pCube21
+    4300014: pasted__pasted__pCylinder76
+    4300016: pasted__pasted__pCylinder85
+    4300018: pasted__pasted__pCylinder79
+    4300020: pasted__pasted__pCylinder80
+    4300022: pasted__pasted__pCylinder78
+    4300024: pasted__pasted__pCylinder69
+    4300026: pasted__pasted__pCylinder70
+    4300028: pasted__pasted__pCylinder105
+    4300030: pasted__pasted__pCylinder106
+    4300032: pasted__pasted__pCylinder87
+    4300034: pasted__pasted__pCylinder74
+    4300036: pasted__pasted__pCylinder75
+    4300038: pasted__pasted__pCylinder89
+    4300040: pasted__pasted__pCylinder88
+    4300042: pasted__pasted__pCylinder119
+    4300044: pasted__pasted__pCylinder97
+    4300046: pasted__pasted__pCylinder100
+    4300048: pasted__pasted__pCylinder73
+    4300050: pasted__pasted__pCylinder72
+    4300052: pasted__pasted__pCylinder84
+    4300054: pasted__pasted__pCylinder98
+    4300056: pasted__pasted__pCylinder114
+    4300058: pasted__pasted__pCylinder113
+    4300060: pasted__pasted__pCylinder112
+    4300062: pasted__pasted__pCylinder110
+    4300064: pasted__pasted__pCylinder111
+    4300066: pasted__pasted__pCylinder115
+    4300068: pasted__pasted__pCylinder103
+    4300070: pasted__pasted__pCylinder102
+    4300072: pasted__pasted__pCube22
+    4300074: pasted__pasted__pCylinder108
+    4300076: pasted__pasted__pCylinder109
+    4300078: pasted__pasted__pCylinder99
+    4300080: pasted__pasted__pCube23
+    4300082: pasted__pasted__pCylinder118
+    4300084: pasted__pasted__pCylinder117
+    4300086: pasted__pasted__pCylinder116
+    4300088: pasted__pasted__pCube32
+    4300090: pasted__pCube6
+    4300092: pasted__pCylinder6
+    4300094: pasted__pCube7
+    4300096: pCylinder1
+    4300098: pCylinder2
+    4300100: pCylinder3
+    4300102: pCube2
+    4300104: pCube3
+    4300106: pPlane1
+    4300108: pPlane2
+    4300110: pCylinder4
+    4300112: pasted__pCylinder123
+    4300114: pasted__pCylinder122
+    4300116: pasted__pPipe44
+    4300118: pasted__pPipe43
+    4300120: pCylinder5
+    4300122: pCylinder6
+    4300124: pCylinder7
+    4300126: pCylinder8
+    4300128: pCylinder9
+    4300130: pCube4
+    4300132: pCube6
+    4300134: pCube7
+    4300136: pCube8
+    4300138: pCylinder10
+    4300140: pCube9
+    4300142: pCube10
+    4300144: pCube11
+    4300146: pCube12
+    4300148: pCube13
+    4300150: pCube14
+    4300152: pasted__pCube4
+    4300154: pasted__pCube4
+    4300156: pasted__pCube4
+    4300158: pasted__pCube4
+    4300160: pCube15
+    4300162: pCube16
+    4300164: pCube17
+    4300166: pCylinder11
+    4300168: pCube18
+    4300170: pCube19
+    4300172: pCube20
+    4300174: pCube21
+    4300176: pCube22
+    4300178: pCube23
+    4300180: pCube24
+    9500000: //RootNode
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: 2fc11df26d3389048bccd63f57d060ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__lambert8
+    second: {fileID: 2100000, guid: c134e8eae1f91f04d969fd572a31ea11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__lambert9
+    second: {fileID: 2100000, guid: b65954832510fc04b930aeaccf5b56b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__lambert4
+    second: {fileID: 2100000, guid: 577248962b291024d8a5c051c980a652, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phong22
+    second: {fileID: 2100000, guid: bb90f69347616334e80c3f78e8e14c1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phong28
+    second: {fileID: 2100000, guid: 7c7241a6463a0ca40be43f87e2058739, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phong32
+    second: {fileID: 2100000, guid: a9754ac249413b149836523719bf1765, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phong33
+    second: {fileID: 2100000, guid: a925656735b3378438e74ce52a9a6bfa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phong34
+    second: {fileID: 2100000, guid: ef3b3b7f086301941ae43ed1ef493dd5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phongE3
+    second: {fileID: 2100000, guid: 0f59f19cf1bf4bc4fafda292eb5e8966, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phongE5
+    second: {fileID: 2100000, guid: f8973c328d85b2a4e84351a482a5849a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phongE6
+    second: {fileID: 2100000, guid: dfd11b9bc4fe6f34a99cb005b63b221e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phongE7
+    second: {fileID: 2100000, guid: 3c4653eb8d4d87a489752e7d363caca9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__pasted__phongE8
+    second: {fileID: 2100000, guid: abf35fe4e5b728241b9e13d51db06977, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phong10
+    second: {fileID: 2100000, guid: a004d55b402910e46b347de9b89fac8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phong18
+    second: {fileID: 2100000, guid: fd38b054d1bf3e3478012a1112e45e1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phong19
+    second: {fileID: 2100000, guid: 7680b5917ddb9c54ab1dd2a06b286cfa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phong38
+    second: {fileID: 2100000, guid: 98543c5c541e3c34bae24782983c470b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phong39
+    second: {fileID: 2100000, guid: b215e8a0b6e171c4bad95e91b70fae46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phong9
+    second: {fileID: 2100000, guid: dc9b4f980c9cf58448181bd95d8472e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phongE2
+    second: {fileID: 2100000, guid: 4f2bccdf45460b14c9781f18e20b1901, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pasted__phongE3
+    second: {fileID: 2100000, guid: 8f7382193314c0d42aceb791e9a9198b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong1
+    second: {fileID: 2100000, guid: 2c31f9e18fc707f4aa63bfac570ebcac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong10
+    second: {fileID: 2100000, guid: 67079c4384440f548b41cc003084214e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong11
+    second: {fileID: 2100000, guid: 514214a461c6ea444a8b4a6f2afce8e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong12
+    second: {fileID: 2100000, guid: e25359fc7711c7e4d8baba093674e20b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong13
+    second: {fileID: 2100000, guid: 1b43531d3b0161f4499d3242fe472648, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong14
+    second: {fileID: 2100000, guid: a69bad9e5d6887547932228d2da055be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong15
+    second: {fileID: 2100000, guid: 2c77583cfd06e4745a33502c6e78a687, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong16
+    second: {fileID: 2100000, guid: b4ae4d9248264f04d955a5e77fc8c0e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong17
+    second: {fileID: 2100000, guid: ef1f4f347d449d54cad80e28b6a86eab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong18
+    second: {fileID: 2100000, guid: 2813fce575499584aa7f1347343f21b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong19
+    second: {fileID: 2100000, guid: 7324174ca49623042baa9cef249b1fa6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong2
+    second: {fileID: 2100000, guid: e8118636e65fa1f43b398a6d12726d6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong20
+    second: {fileID: 2100000, guid: f227c62f2bb05c246a0611f44bfe7bd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong3
+    second: {fileID: 2100000, guid: 0eb11c3b79b83c346b34c12817ef055f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong4
+    second: {fileID: 2100000, guid: a0c2c0df0c1814048a0285d909adcc00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong5
+    second: {fileID: 2100000, guid: d4519c0fb336f9a4fb446af0fbf743e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong6
+    second: {fileID: 2100000, guid: a94657a3d24c3ac4fbc643edf9025f5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong7
+    second: {fileID: 2100000, guid: 59b5599ff224afe45b684438dfeab85a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong8
+    second: {fileID: 2100000, guid: 34eb438e4b448ce4c9d23fef2ea30bff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong9
+    second: {fileID: 2100000, guid: d17c50ee1fafd8b4786f2d18e8481247, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phongE1
+    second: {fileID: 2100000, guid: 2e9653a8c067f3247b3d47c7d6d08580, type: 2}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
